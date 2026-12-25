@@ -7,7 +7,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Interactive_Web_Simulation-0066cc?style=for-the-badge&logo=googlechrome&logoColor=white)](https://IBahaaaldin.github.io/apple-tv-os-launcher/)
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Active-success?style=for-the-badge&logo=github)](https://IBahaaaldin.github.io/apple-tv-os-launcher/)
 [![APK Size](https://img.shields.io/badge/APK_Size-532_KB-blueviolet?style=for-the-badge&logo=android)](clean-tv-launcher-release.apk)
-[![License](https://img.shields.io/badge/License-MIT-emerald?style=for-the-badge)](restore.sh)
+[![License](https://img.shields.io/badge/License-MIT-emerald?style=for-the-badge)](LICENSE)
 
 ---
 
